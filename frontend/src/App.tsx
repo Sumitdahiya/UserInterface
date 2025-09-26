@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import { Routes, Route, Navigate, useNavigate } from 'react-router-dom'
 import Dashboard from './pages/Dashboard'
-import SimplePenetrationTesting from './pages/SimplePenetrationTesting'
+import SimplePenetrationTestingEnhanced from './pages/SimplePenetrationTesting_Enhanced'
 
 // Original sophisticated layout component
 function CybrtyLayout({ children }: { children: React.ReactNode }) {
@@ -514,7 +514,7 @@ function App() {
       } />
       <Route path="/penetration-testing" element={
         <CybrtyLayout>
-          <SimplePenetrationTesting />
+          <SimplePenetrationTestingEnhanced />
         </CybrtyLayout>
       } />
       
